@@ -166,6 +166,36 @@
         .toc a:hover {
             text-decoration: underline;
         }
+
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        .btn-github {
+            background-color: #333;
+        }
+
+        .btn-github:hover {
+            background-color: #000;
+        }
     </style>
     <script type="module">
         import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
@@ -179,6 +209,13 @@
         <header>
             <h1>Spare Parts Depot</h1>
             <div class="subtitle">A Next-Generation E-Commerce Solution for Automotive Components</div>
+
+            <div class="action-buttons">
+                <a href="https://spare-part-depot-production.up.railway.app/" class="btn" target="_blank">View Live
+                    Project</a>
+                <a href="https://github.com/qaisarhussain350/spare-part-depot/" class="btn btn-github"
+                    target="_blank">View GitHub Repo</a>
+            </div>
 
             <div class="meta-info">
                 <p><strong>Submitted By:</strong> Aftab Hussain & Kinza Tanveer</p>
